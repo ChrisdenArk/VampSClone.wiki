@@ -1,0 +1,1 @@
+Bem vindo a Wiki do projeto VampSClone, desenvolvido para a matéria Engenharia de Software da turma 05G
